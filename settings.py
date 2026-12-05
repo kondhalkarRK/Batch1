@@ -1,4 +1,6 @@
 """
+#adding new line
+
 config/settings.py
 """
 import os
