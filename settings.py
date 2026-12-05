@@ -2,6 +2,7 @@
 #adding new line
 
 config/settings.py
+vinay added something new
 """
 import os
 import logging
