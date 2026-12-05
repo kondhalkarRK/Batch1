@@ -2,6 +2,9 @@
 #adding new line
 
 config/settings.py
+
+new line itema added import 
+xyz
 """
 import os
 import logging
